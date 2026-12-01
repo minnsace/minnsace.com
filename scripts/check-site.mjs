@@ -177,7 +177,7 @@ for (const text of ["Minnsace Inc.", "mailto:hello@minnsace.com", "https://store
 }
 const homeHtml = read("index.html");
 const lethecary = homeHtml.slice(homeHtml.indexOf('id="lethecary"'), homeHtml.indexOf('id="studio"'));
-check(lethecary.includes("first-person psychological horror") && lethecary.includes("Unreal Engine 5") && lethecary.includes("psychiatrist"), "The Lethecary section must describe the confirmed game");
+check(lethecary.includes("first-person psychological horror") && lethecary.includes("Forge") && lethecary.includes("psychiatrist"), "The Lethecary section must describe the confirmed game");
 check(!/store\.steampowered\.com|itch\.io/i.test(lethecary), "The Lethecary section must not include a store link");
 for (const url of ["https://austinmcgaugh.com/", "https://austinmcgaugh.com/about/"]) {
   check(homeHtml.includes(`href="${url}"`), `Homepage must link to ${url}`);
@@ -224,3 +224,4 @@ check(!sitemap.includes("404"), "Sitemap must not list the 404 page");
 check(read("robots.txt").includes("Sitemap: https://minnsace.com/sitemap.xml"), "robots.txt must reference the sitemap");
 assert.equal(errors.length, 0, `Site checks failed:\n${errors.join("\n")}`);
 console.log(`PASS: ${pages.size} pages; local links, anchors, SEO metadata, visible JSON-LD, founder profiles, image alt attributes, PNG assets, sitemap, and confirmed company/game information.`);
+
