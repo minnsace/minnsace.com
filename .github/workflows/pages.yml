@@ -27,7 +27,7 @@ jobs:
       - name: Package public files
         run: |
           mkdir _site
-          cp index.html about.html privacy.html 404.html styles.css CNAME .nojekyll robots.txt sitemap.xml _site/
+          cp index.html about.html privacy.html 404.html styles.css CNAME .nojekyll robots.txt sitemap.xml app-ads.txt _site/
           cp -r assets _site/assets
           cp -r dailyverse _site/dailyverse
           cp -r sudoku _site/sudoku
