@@ -66,7 +66,14 @@ export async function createWorld({canvas,booths,npcDefs,manifest,quality,reduce
       raycaster.set(camera.position,direction.normalize());const hit=raycaster.intersectObjects(scene.children,true)[0];return hit?.object.userData.npcId===n.def.id;
     });
   }
-  function action(){const npc=nearbyNpc();if(npc){controls.setEnabled(false);onNpc(npc);return true;}return interact(pick(new Vector2()));}
+  function promptFor(hit){
+    if(!hit||hit.distance>4.5)return '';
+    if(hit.object.userData.directory)return 'Open directory';
+    const n=npcs.find(n=>n.def.id===hit.object.userData.npcId);
+    if(n)return n.def.id==='mia'?'Observe Mia':'Talk to '+n.def.name;
+    return hit.object.userData.hotspotId?'View exhibit':'';
+  }
+  function action(){if(interact(pick(new Vector2())))return true;const npc=nearbyNpc();if(npc){controls.setEnabled(false);onNpc(npc);return true;}return false;}
   controls=makeControls(canvas,camera,navigation,{
     onInteract:action,
     onTap(e,locked){
@@ -93,7 +100,7 @@ export async function createWorld({canvas,booths,npcDefs,manifest,quality,reduce
       presence.publishPose({position:controls.position,yaw:controls.yaw});
       renderer.info.reset();renderer.render(scene,camera);
       frames.push(elapsed);if(frames.length>120)frames.shift();
-      if(now-lastPrompt>150){const n=nearbyNpc(),hit=pick(new Vector2());onPrompt(n?(n.def.id==='mia'?'Observe Mia':'Talk to '+n.def.name):hit?.distance<=4.5?(hit.object.userData.directory?'Open directory':hit.object.userData.hotspotId?'View exhibit':''):'');lastPrompt=now;}
+      if(now-lastPrompt>150){const target=promptFor(pick(new Vector2())),n=target?null:nearbyNpc();onPrompt(target||(n?(n.def.id==='mia'?'Observe Mia':'Talk to '+n.def.name):''));lastPrompt=now;}
       if(now-lastReport>1000){
         const info=renderer.info;
         const textureBytes=displays.reduce((sum,d)=>sum+(d.texture.userData.estimatedBytes||0),0);

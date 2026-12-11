@@ -62,7 +62,8 @@ export function codeBooth(def,quality){
   else{box(root,2.4,1,1,-2,.5,1.2,graphite);box(root,1.3,1.05,1.3,2,.525,-.8,graphite);signature(root,def.signature,accent);}
   box(root,forge?12:6.5,.04,.03,0,.04,d/2,accent);
   for(const kind of ['fascia','screen','poster']){
-    const display=makeDisplay(def,Math.max(kind==='fascia'?512:0,quality.textureEdge),kind);displays.push({...display,animated:kind==='screen'});
+    const edge=kind==='poster'?Math.min(512,quality.textureEdge):Math.max(kind==='fascia'?512:0,quality.textureEdge);
+    const display=makeDisplay(def,edge,kind);displays.push({...display,animated:kind==='screen'});
     if(kind==='fascia')panel(root,display,w-.6,forge?1.3:.9,0,h-.95,d/2+.16);
     if(kind==='screen')panel(root,display,forge?9:4,forge?3.8:2.1,forge?0:-.8,forge?3.1:2.35,-d/2+.14);
     if(kind==='poster')panel(root,display,forge?2.6:1.9,forge?1.65:1.2,forge?-6:2.65,forge?3.1:2.8,-d/2+.15);
