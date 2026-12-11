@@ -184,7 +184,11 @@ kill or take over the other builder's Blender or server. Recheck available tools
 at stage boundaries. Use local port 4322 or higher only.
 
 Reference studied in text: https://webgpu.com/showcase/gen-02-portfolio-an-immersive-world/
-and https://samsy.ninja/ (visual inspection pending). Learn from the spatial
+and https://samsy.ninja/. Browser recovered after initialization failure. Walked
+forward and across the plaza; inspected Works focus transition, next/previous
+project controls, About and return to Explore. User specifically requested
+movement and persistent navigation. Convention uses Explore / Exhibitors / Studio,
+collision-routed booth visits, next/previous booths and return to plaza. Learn from the spatial
 presentation and discovery; do not copy assets. Game evidence: protected pages,
 the pinned apartment files above, and
 https://store.steampowered.com/app/2071710/Deadlight_Tavern/.

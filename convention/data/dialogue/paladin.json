@@ -1,0 +1,109 @@
+{
+  "start": "welcome",
+  "nodes": {
+    "welcome": {
+      "text": "Welcome to the convention. The plaza is yours to explore.",
+      "choices": [
+        {
+          "label": "Tell me about the Forge.",
+          "next": "forge"
+        },
+        {
+          "label": "What is NARROWGATE?",
+          "next": "game"
+        },
+        {
+          "label": "Help me find my way.",
+          "next": "directions"
+        }
+      ]
+    },
+    "forge": {
+      "pitchRef": "forge",
+      "choices": [
+        {
+          "label": "What can I see there?",
+          "next": "display"
+        },
+        {
+          "label": "And NARROWGATE?",
+          "next": "game"
+        }
+      ]
+    },
+    "game": {
+      "pitchRef": "narrowgate",
+      "choices": [
+        {
+          "label": "When is it ready?",
+          "next": "status"
+        },
+        {
+          "label": "Where is its booth?",
+          "next": "directions"
+        }
+      ]
+    },
+    "display": {
+      "text": "The pavilion has a motion display made for this convention.",
+      "choices": [
+        {
+          "label": "Where is it?",
+          "next": "directions"
+        },
+        {
+          "label": "Back to NARROWGATE.",
+          "next": "game"
+        }
+      ]
+    },
+    "status": {
+      "text": "It is in development. There is no confirmed release date to share here.",
+      "choices": [
+        {
+          "label": "Other games?",
+          "next": "games"
+        },
+        {
+          "label": "Thank you.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "directions": {
+      "text": "Walk north for the Forge. NARROWGATE is on the west aisle. The east aisle holds the mobile row.",
+      "choices": [
+        {
+          "label": "Other games?",
+          "next": "games"
+        },
+        {
+          "label": "I will take a look.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "games": {
+      "pitchRef": "deadlight-tavern",
+      "choices": [
+        {
+          "label": "About the Forge.",
+          "next": "forge"
+        },
+        {
+          "label": "Time to explore.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "farewell": {
+      "text": "Enjoy the hall. I will be here if you need directions.",
+      "choices": [
+        {
+          "label": "Leave conversation.",
+          "next": null
+        }
+      ]
+    }
+  }
+}

@@ -24,6 +24,12 @@ jobs:
           node-version: '22'
       - name: Check website
         run: npm run check
+      - name: Install pinned convention dependencies
+        run: npm ci
+      - name: Check convention navigation and dialogue
+        run: npm run test:convention
+      - name: Compile convention source (not yet the published homepage)
+        run: npm run build:convention
       - name: Check protected source bytes
         run: node scripts/check-protected.mjs
       - name: Package public files

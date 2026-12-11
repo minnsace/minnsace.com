@@ -1,0 +1,114 @@
+{
+  "start": "welcome",
+  "nodes": {
+    "welcome": {
+      "text": "Welcome. I am the Sacristan. How may I assist?",
+      "choices": [
+        {
+          "label": "Tell me about ABSOLUTION.",
+          "next": "game"
+        },
+        {
+          "label": "Your role here?",
+          "next": "role"
+        },
+        {
+          "label": "Where may I go?",
+          "next": "directions"
+        }
+      ]
+    },
+    "game": {
+      "pitchRef": "absolution",
+      "choices": [
+        {
+          "label": "What can you tell me of its tone?",
+          "next": "tone"
+        },
+        {
+          "label": "Can I play it today?",
+          "next": "status"
+        },
+        {
+          "label": "Thank you.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "role": {
+      "text": "I attend to this booth and its visitors. Courtesy and order are useful habits.",
+      "choices": [
+        {
+          "label": "About the game.",
+          "next": "game"
+        },
+        {
+          "label": "Then I shall not keep you.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "tone": {
+      "text": "Evil is evil. My part here is to receive you courteously and answer what I can.",
+      "choices": [
+        {
+          "label": "Is there a release date?",
+          "next": "status"
+        },
+        {
+          "label": "The studio’s engine?",
+          "next": "forge"
+        }
+      ]
+    },
+    "status": {
+      "text": "It is in development. I have no release date to announce.",
+      "choices": [
+        {
+          "label": "The engine?",
+          "next": "forge"
+        },
+        {
+          "label": "Understood.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "forge": {
+      "pitchRef": "forge",
+      "text": "The pavilion stands at the north end of the hall.",
+      "choices": [
+        {
+          "label": "Directions, please.",
+          "next": "directions"
+        },
+        {
+          "label": "Thank you.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "directions": {
+      "text": "The Forge is north. The other game booths line the west aisle; the mobile row is east. The directory is by the entrance.",
+      "choices": [
+        {
+          "label": "About ABSOLUTION.",
+          "next": "game"
+        },
+        {
+          "label": "I shall explore.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "farewell": {
+      "text": "Of course. Enjoy your visit.",
+      "choices": [
+        {
+          "label": "Leave conversation.",
+          "next": null
+        }
+      ]
+    }
+  }
+}

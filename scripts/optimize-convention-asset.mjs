@@ -1,0 +1,15 @@
+import {execFileSync} from 'node:child_process';
+import {readFile,writeFile,mkdir,stat} from 'node:fs/promises';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=fileURLToPath(new URL('../',import.meta.url)),path=resolve(root,'docs/convention/ASSET-MANIFEST.json');
+const manifest=JSON.parse(await readFile(path,'utf8')),id=process.argv[2],a=manifest.assets.find(x=>x.id===id);
+if(!a)throw Error('Supply an exact asset ID from the manifest');
+if(!a.renderReviewed||!a.renderEvidence)throw Error('Inspect the Blender render and record review before exporting/optimizing');
+await stat(resolve(root,a.renderEvidence));
+const input=resolve(root,a.rawGlb),output=resolve(root,a.optimizedGlb);await mkdir(dirname(output),{recursive:true});
+const before=(await stat(input)).size;
+execFileSync(process.execPath,[resolve(root,'node_modules/@gltf-transform/cli/bin/cli.js'),'optimize',input,output,'--compress','meshopt','--flatten','false','--join','false','--palette','false','--texture-compress','webp','--texture-size',String(Math.max(1,...a.textureMaxEdges))],{stdio:'inherit'});
+a.beforeBytes=before;a.afterBytes=(await stat(output)).size;a.status='optimized-awaiting-inspection';
+await writeFile(path,JSON.stringify(manifest,null,2)+'\n');
+console.log(`${id}: ${a.beforeBytes} → ${a.afterBytes} bytes. Inspect compressed GLB and record counts before status=ready.`);

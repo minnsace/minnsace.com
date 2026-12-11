@@ -1,0 +1,117 @@
+{
+  "start": "welcome",
+  "nodes": {
+    "welcome": {
+      "text": "Welcome to the mobile row. Which booth shall we visit?",
+      "choices": [
+        {
+          "label": "Daily Verse.",
+          "next": "daily"
+        },
+        {
+          "label": "Plain Hunt.",
+          "next": "hunt"
+        },
+        {
+          "label": "Sudoku.",
+          "next": "sudoku"
+        },
+        {
+          "label": "Still Blocks.",
+          "next": "blocks"
+        }
+      ]
+    },
+    "daily": {
+      "pitchRef": "daily-verse",
+      "text": "Daily Verse is at the south end of this aisle.",
+      "choices": [
+        {
+          "label": "Another game.",
+          "next": "welcome"
+        },
+        {
+          "label": "Where are the others?",
+          "next": "directions"
+        }
+      ]
+    },
+    "hunt": {
+      "pitchRef": "plain-hunt",
+      "text": "Plain Hunt is the next booth north of Daily Verse.",
+      "choices": [
+        {
+          "label": "Another game.",
+          "next": "welcome"
+        },
+        {
+          "label": "Is more information available?",
+          "next": "status"
+        }
+      ]
+    },
+    "sudoku": {
+      "pitchRef": "sudoku",
+      "text": "Its booth is north of Plain Hunt.",
+      "choices": [
+        {
+          "label": "Another game.",
+          "next": "welcome"
+        },
+        {
+          "label": "Where can I find the link?",
+          "next": "status"
+        }
+      ]
+    },
+    "blocks": {
+      "pitchRef": "still-blocks",
+      "text": "Still Blocks is at the north end of the mobile row.",
+      "choices": [
+        {
+          "label": "Another game.",
+          "next": "welcome"
+        },
+        {
+          "label": "Is more information available?",
+          "next": "status"
+        }
+      ]
+    },
+    "directions": {
+      "text": "From south to north: Daily Verse, Plain Hunt, Sudoku, Still Blocks. The directory can guide you to any booth.",
+      "choices": [
+        {
+          "label": "Tell me about a game.",
+          "next": "welcome"
+        },
+        {
+          "label": "Thank you.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "status": {
+      "text": "Each booth shows its current status. Where a verified link is available, its information panel includes it.",
+      "choices": [
+        {
+          "label": "Another game.",
+          "next": "welcome"
+        },
+        {
+          "label": "Thank you.",
+          "next": "farewell"
+        }
+      ]
+    },
+    "farewell": {
+      "text": "Enjoy your visit.",
+      "choices": [
+        {
+          "label": "Leave conversation.",
+          "next": null
+        }
+      ]
+    }
+  }
+}

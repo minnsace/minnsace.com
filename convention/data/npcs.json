@@ -1,0 +1,87 @@
+[
+  {
+    "id": "sacristan",
+    "name": "The Sacristan",
+    "booth": "absolution",
+    "dialogue": "sacristan",
+    "route": [
+      {
+        "x": -12,
+        "z": -22
+      },
+      {
+        "x": -10,
+        "z": -20
+      },
+      {
+        "x": -10,
+        "z": -24
+      }
+    ],
+    "speed": 0.8
+  },
+  {
+    "id": "paladin",
+    "name": "The Paladin",
+    "booth": "forge",
+    "dialogue": "paladin",
+    "route": [
+      {
+        "x": -5,
+        "z": 12
+      },
+      {
+        "x": 5,
+        "z": 12
+      },
+      {
+        "x": 5,
+        "z": 0
+      },
+      {
+        "x": -5,
+        "z": 0
+      }
+    ],
+    "speed": 1
+  },
+  {
+    "id": "usher",
+    "name": "Mobile-row usher",
+    "booth": "daily-verse",
+    "dialogue": "usher",
+    "route": [
+      {
+        "x": 11,
+        "z": 20
+      },
+      {
+        "x": 11,
+        "z": 8
+      },
+      {
+        "x": 11,
+        "z": -4
+      },
+      {
+        "x": 11,
+        "z": -16
+      }
+    ],
+    "speed": 0.9
+  },
+  {
+    "id": "mia",
+    "name": "Mia",
+    "booth": null,
+    "dialogue": null,
+    "route": [
+      {
+        "x": -6,
+        "z": 26
+      }
+    ],
+    "speed": 0,
+    "line": "Mia is asleep. The convention is hers; she allows it."
+  }
+]

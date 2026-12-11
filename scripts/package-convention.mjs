@@ -1,0 +1,13 @@
+import {mkdir,copyFile,cp,readFile} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import {resolve} from 'node:path';
+const root=fileURLToPath(new URL('../',import.meta.url));
+execFileSync(process.execPath,['scripts/check-convention-assets.mjs'],{cwd:root,stdio:'inherit'});
+const out=resolve(root,'dist-convention');
+await readFile(resolve(out,'index.html'));
+for(const path of ['privacy.html','app-ads.txt','styles.css','CNAME','.nojekyll','404.html','about.html'])await copyFile(resolve(root,path),resolve(out,path));
+for(const name of ['sudoku','dailyverse','assets'])await cp(resolve(root,name),resolve(out,name),{recursive:true});
+await mkdir(out,{recursive:true});
+execFileSync(process.execPath,['scripts/check-protected.mjs','--dir',out],{cwd:root,stdio:'inherit'});
+console.log('Convention package ready; publish only after live QA prerequisites are satisfied.');

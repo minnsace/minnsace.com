@@ -1,3 +1,6 @@
 __pycache__/
 _site/
 node_modules/
+dist-convention/
+art/convention/raw/
+*.blend1
