@@ -1,0 +1,9 @@
+docs/convention/protected/* -text
+privacy.html -text
+app-ads.txt -text
+sudoku/index.html -text
+dailyverse/index.html -text
+*.mjs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf

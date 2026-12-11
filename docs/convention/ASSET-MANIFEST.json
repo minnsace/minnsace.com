@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "unit": "metre",
+  "axis": "Y-up; front +Z",
+  "sourceReference": "Existing assets/minnsace-icon.png for horse mark; no apartment art copied",
+  "assets": [
+    {
+      "id": "booth-kit",
+      "dimensions": [
+        8,
+        6,
+        4.4
+      ],
+      "triangleBudget": 12000,
+      "materials": [
+        "graphite",
+        "brushed metal",
+        "emissive accent"
+      ],
+      "textureMaxEdges": [
+        1024,
+        1024
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/booth-kit.blend",
+      "pythonFile": "art/convention/booth-kit.py",
+      "rawGlb": "art/convention/raw/booth-kit.glb",
+      "optimizedGlb": "public/models/booth-kit.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "forge-pavilion",
+      "dimensions": [
+        16,
+        10,
+        7
+      ],
+      "triangleBudget": 25000,
+      "materials": [
+        "graphite",
+        "vermilion",
+        "glass"
+      ],
+      "textureMaxEdges": [
+        1024,
+        1024
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/forge-pavilion.blend",
+      "pythonFile": "art/convention/forge-pavilion.py",
+      "rawGlb": "art/convention/raw/forge-pavilion.glb",
+      "optimizedGlb": "public/models/forge-pavilion.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "horse-mark",
+      "dimensions": [
+        4,
+        1.4,
+        4
+      ],
+      "triangleBudget": 12000,
+      "materials": [
+        "silver",
+        "vermilion"
+      ],
+      "textureMaxEdges": [
+        1024
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/horse-mark.blend",
+      "pythonFile": "art/convention/horse-mark.py",
+      "rawGlb": "art/convention/raw/horse-mark.glb",
+      "optimizedGlb": "public/models/horse-mark.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "minnsace-sign",
+      "dimensions": [
+        10,
+        0.25,
+        1.4
+      ],
+      "triangleBudget": 8000,
+      "materials": [
+        "warm white emission"
+      ],
+      "textureMaxEdges": [],
+      "status": "queued",
+      "blendFile": "art/convention/minnsace-sign.blend",
+      "pythonFile": "art/convention/minnsace-sign.py",
+      "rawGlb": "art/convention/raw/minnsace-sign.glb",
+      "optimizedGlb": "public/models/minnsace-sign.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "directory",
+      "dimensions": [
+        3.6,
+        0.4,
+        2.6
+      ],
+      "triangleBudget": 2500,
+      "materials": [
+        "graphite",
+        "cyan"
+      ],
+      "textureMaxEdges": [
+        1024
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/directory.blend",
+      "pythonFile": "art/convention/directory.py",
+      "rawGlb": "art/convention/raw/directory.glb",
+      "optimizedGlb": "public/models/directory.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "after-vespers",
+      "dimensions": [
+        0.6,
+        0.6,
+        1.1
+      ],
+      "triangleBudget": 3000,
+      "materials": [
+        "violet glass",
+        "warm metal"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/after-vespers.blend",
+      "pythonFile": "art/convention/after-vespers.py",
+      "rawGlb": "art/convention/raw/after-vespers.glb",
+      "optimizedGlb": "public/models/after-vespers.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "the-lethecary",
+      "dimensions": [
+        0.7,
+        0.7,
+        1.1
+      ],
+      "triangleBudget": 4000,
+      "materials": [
+        "teal glass",
+        "silver"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/the-lethecary.blend",
+      "pythonFile": "art/convention/the-lethecary.py",
+      "rawGlb": "art/convention/raw/the-lethecary.glb",
+      "optimizedGlb": "public/models/the-lethecary.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "narrowgate",
+      "dimensions": [
+        1.2,
+        0.35,
+        1.4
+      ],
+      "triangleBudget": 4000,
+      "materials": [
+        "verdigris",
+        "green"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/narrowgate.blend",
+      "pythonFile": "art/convention/narrowgate.py",
+      "rawGlb": "art/convention/raw/narrowgate.glb",
+      "optimizedGlb": "public/models/narrowgate.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "deadlight-tavern",
+      "dimensions": [
+        1,
+        0.6,
+        1
+      ],
+      "triangleBudget": 5000,
+      "materials": [
+        "amber glass",
+        "brass",
+        "wood"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/deadlight-tavern.blend",
+      "pythonFile": "art/convention/deadlight-tavern.py",
+      "rawGlb": "art/convention/raw/deadlight-tavern.glb",
+      "optimizedGlb": "public/models/deadlight-tavern.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "absolution",
+      "dimensions": [
+        0.7,
+        0.45,
+        1
+      ],
+      "triangleBudget": 4000,
+      "materials": [
+        "ivory",
+        "silver",
+        "black"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/absolution.blend",
+      "pythonFile": "art/convention/absolution.py",
+      "rawGlb": "art/convention/raw/absolution.glb",
+      "optimizedGlb": "public/models/absolution.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "daily-verse",
+      "dimensions": [
+        0.8,
+        0.6,
+        0.2
+      ],
+      "triangleBudget": 3000,
+      "materials": [
+        "blue cloth",
+        "ivory"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/daily-verse.blend",
+      "pythonFile": "art/convention/daily-verse.py",
+      "rawGlb": "art/convention/raw/daily-verse.glb",
+      "optimizedGlb": "public/models/daily-verse.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "plain-hunt",
+      "dimensions": [
+        0.8,
+        0.5,
+        0.9
+      ],
+      "triangleBudget": 3000,
+      "materials": [
+        "amber glass",
+        "graphite"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/plain-hunt.blend",
+      "pythonFile": "art/convention/plain-hunt.py",
+      "rawGlb": "art/convention/raw/plain-hunt.glb",
+      "optimizedGlb": "public/models/plain-hunt.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "sudoku",
+      "dimensions": [
+        0.9,
+        0.15,
+        0.9
+      ],
+      "triangleBudget": 3000,
+      "materials": [
+        "turquoise",
+        "ivory"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/sudoku.blend",
+      "pythonFile": "art/convention/sudoku.py",
+      "rawGlb": "art/convention/raw/sudoku.glb",
+      "optimizedGlb": "public/models/sudoku.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "still-blocks",
+      "dimensions": [
+        0.9,
+        0.9,
+        1.1
+      ],
+      "triangleBudget": 3000,
+      "materials": [
+        "lavender",
+        "graphite"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/still-blocks.blend",
+      "pythonFile": "art/convention/still-blocks.py",
+      "rawGlb": "art/convention/raw/still-blocks.glb",
+      "optimizedGlb": "public/models/still-blocks.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "open-source",
+      "dimensions": [
+        0.9,
+        0.4,
+        0.8
+      ],
+      "triangleBudget": 2000,
+      "materials": [
+        "cyan alloy"
+      ],
+      "textureMaxEdges": [
+        512
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/open-source.blend",
+      "pythonFile": "art/convention/open-source.py",
+      "rawGlb": "art/convention/raw/open-source.glb",
+      "optimizedGlb": "public/models/open-source.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    },
+    {
+      "id": "sacristan",
+      "dimensions": [
+        0.6,
+        0.4,
+        1.8
+      ],
+      "triangleBudget": 20000,
+      "materials": [
+        "dark cloth",
+        "ivory"
+      ],
+      "textureMaxEdges": [
+        1024,
+        1024
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/sacristan.blend",
+      "pythonFile": "art/convention/sacristan.py",
+      "rawGlb": "art/convention/raw/sacristan.glb",
+      "optimizedGlb": "public/models/sacristan.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": {
+        "provider": "Mixamo",
+        "requiredClips": [
+          "Idle",
+          "Walk"
+        ],
+        "source": null
+      }
+    },
+    {
+      "id": "paladin",
+      "dimensions": [
+        0.9,
+        0.6,
+        2
+      ],
+      "triangleBudget": 28000,
+      "materials": [
+        "steel",
+        "vermilion"
+      ],
+      "textureMaxEdges": [
+        1024,
+        1024
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/paladin.blend",
+      "pythonFile": "art/convention/paladin.py",
+      "rawGlb": "art/convention/raw/paladin.glb",
+      "optimizedGlb": "public/models/paladin.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": {
+        "provider": "Mixamo",
+        "requiredClips": [
+          "Idle",
+          "Walk"
+        ],
+        "source": null
+      }
+    },
+    {
+      "id": "usher",
+      "dimensions": [
+        0.6,
+        0.4,
+        1.75
+      ],
+      "triangleBudget": 18000,
+      "materials": [
+        "graphite cloth",
+        "cyan"
+      ],
+      "textureMaxEdges": [
+        1024,
+        1024
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/usher.blend",
+      "pythonFile": "art/convention/usher.py",
+      "rawGlb": "art/convention/raw/usher.glb",
+      "optimizedGlb": "public/models/usher.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": {
+        "provider": "Mixamo",
+        "requiredClips": [
+          "Idle",
+          "Walk"
+        ],
+        "source": null
+      }
+    },
+    {
+      "id": "mia",
+      "dimensions": [
+        0.8,
+        0.65,
+        0.35
+      ],
+      "triangleBudget": 12000,
+      "materials": [
+        "coat unverified",
+        "plum cushion"
+      ],
+      "textureMaxEdges": [
+        1024
+      ],
+      "status": "queued",
+      "blendFile": "art/convention/mia.blend",
+      "pythonFile": "art/convention/mia.py",
+      "rawGlb": "art/convention/raw/mia.glb",
+      "optimizedGlb": "public/models/mia.glb",
+      "renderEvidence": null,
+      "renderReviewed": false,
+      "beforeBytes": null,
+      "afterBytes": null,
+      "triangles": null,
+      "textureBytes": null,
+      "animation": null
+    }
+  ]
+}
