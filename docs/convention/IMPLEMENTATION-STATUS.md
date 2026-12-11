@@ -1,7 +1,7 @@
 # Convention implementation status — 2026-12-11
 
-The Blender-free client package is implemented. The live deployment and final
-verification evidence are recorded in VERIFICATION.md after publishing.
+The Blender-free client package is implemented. The preview is live at /convention/.
+Live deployment and verification evidence are recorded in VERIFICATION.md.
 
 - Code-built hall and eleven booth/pavilion exhibits with generated fascia,
   posters, motion screens, signature stand-ins, six shared lights and one planar
