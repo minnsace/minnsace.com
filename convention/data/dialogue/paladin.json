@@ -2,67 +2,180 @@
   "start": "welcome",
   "nodes": {
     "welcome": {
-      "text": "Welcome to the convention. The plaza is yours to explore.",
+      "text": "Welcome, traveler. I keep the plaza and point the way. Five Forge titles stand along the west aisle. Which banner brings you here?",
       "choices": [
         {
-          "label": "Tell me about the Forge.",
-          "next": "forge"
+          "label": "After Vespers.",
+          "next": "vespers"
         },
         {
-          "label": "What is NARROWGATE?",
-          "next": "game"
+          "label": "The Lethecary.",
+          "next": "lethecary"
+        },
+        {
+          "label": "NARROWGATE.",
+          "next": "narrowgate"
+        },
+        {
+          "label": "Deadlight Tavern.",
+          "next": "deadlight"
+        },
+        {
+          "label": "ABSOLUTION.",
+          "next": "absolution"
+        },
+        {
+          "label": "The Forge itself.",
+          "next": "forge"
         },
         {
           "label": "Help me find my way.",
           "next": "directions"
+        },
+        {
+          "label": "Leave conversation.",
+          "next": null
+        }
+      ]
+    },
+    "vespers": {
+      "pitchRef": "after-vespers",
+      "text": "Its violet banner is on the west aisle, just north of Deadlight Tavern. Take your time there.",
+      "choices": [
+        {
+          "label": "Teleport to After Vespers.",
+          "next": null,
+          "visit": "after-vespers"
+        },
+        {
+          "label": "Tell me about another title.",
+          "next": "welcome"
+        },
+        {
+          "label": "Is there a release date?",
+          "next": "status"
+        }
+      ]
+    },
+    "lethecary": {
+      "pitchRef": "the-lethecary",
+      "text": "Look for the teal banner between ABSOLUTION and NARROWGATE. The exhibit panel opens its project page.",
+      "choices": [
+        {
+          "label": "Teleport to The Lethecary.",
+          "next": null,
+          "visit": "the-lethecary"
+        },
+        {
+          "label": "Tell me about another title.",
+          "next": "welcome"
+        },
+        {
+          "label": "Leave conversation.",
+          "next": null
+        }
+      ]
+    },
+    "narrowgate": {
+      "pitchRef": "narrowgate",
+      "text": "The green banner marks its place in the middle of the west aisle. I can show you the booth; I have no release date to promise.",
+      "choices": [
+        {
+          "label": "Teleport to NARROWGATE.",
+          "next": null,
+          "visit": "narrowgate"
+        },
+        {
+          "label": "Tell me about another title.",
+          "next": "welcome"
+        },
+        {
+          "label": "About the engine.",
+          "next": "forge"
+        }
+      ]
+    },
+    "deadlight": {
+      "pitchRef": "deadlight-tavern",
+      "text": "That banner is nearest the entrance on the west side. Deadlight Tavern is released; its panel leads to Steam.",
+      "choices": [
+        {
+          "label": "Teleport to Deadlight Tavern.",
+          "next": null,
+          "visit": "deadlight-tavern"
+        },
+        {
+          "label": "Tell me about another title.",
+          "next": "welcome"
+        },
+        {
+          "label": "Leave conversation.",
+          "next": null
+        }
+      ]
+    },
+    "absolution": {
+      "pitchRef": "absolution",
+      "text": "At the north end of the west aisle. The Sacristan attends the booth. He will receive your questions.",
+      "choices": [
+        {
+          "label": "Teleport to ABSOLUTION.",
+          "next": null,
+          "visit": "absolution"
+        },
+        {
+          "label": "Tell me about another title.",
+          "next": "welcome"
+        },
+        {
+          "label": "Leave conversation.",
+          "next": null
         }
       ]
     },
     "forge": {
       "pitchRef": "forge",
+      "text": "The pavilion anchors the north end. Its screen carries a motion display made for this convention. These are the tools behind the banners.",
       "choices": [
         {
-          "label": "What can I see there?",
-          "next": "display"
+          "label": "Teleport to the Forge pavilion.",
+          "next": null,
+          "visit": "forge"
         },
         {
-          "label": "And NARROWGATE?",
-          "next": "game"
-        }
-      ]
-    },
-    "game": {
-      "pitchRef": "narrowgate",
-      "choices": [
-        {
-          "label": "When is it ready?",
-          "next": "status"
+          "label": "Tell me about another title.",
+          "next": "welcome"
         },
         {
-          "label": "Where is its booth?",
+          "label": "Show me the layout.",
           "next": "directions"
         }
       ]
     },
-    "display": {
-      "text": "The pavilion has a motion display made for this convention.",
+    "directions": {
+      "text": "Forge titles to the west; mobile games to the east; the Forge pavilion straight north. The open-source corner is northeast, with its first project in the works. The entrance directory offers a jump to every booth and area.",
       "choices": [
         {
-          "label": "Where is it?",
-          "next": "directions"
+          "label": "Teleport to the directory.",
+          "next": null,
+          "visit": "entrance"
         },
         {
-          "label": "Back to NARROWGATE.",
-          "next": "game"
+          "label": "Tell me about another title.",
+          "next": "welcome"
+        },
+        {
+          "label": "I will explore.",
+          "next": "farewell"
         }
       ]
     },
     "status": {
-      "text": "It is in development. There is no confirmed release date to share here.",
+      "text": "The booths carry the information we can share. Unannounced dates remain unannounced. Where a project or store page is available, the exhibit panel will take you there.",
       "choices": [
         {
-          "label": "Other games?",
-          "next": "games"
+          "label": "Tell me about another title.",
+          "next": "welcome"
         },
         {
           "label": "Thank you.",
@@ -70,34 +183,8 @@
         }
       ]
     },
-    "directions": {
-      "text": "Walk north for the Forge. NARROWGATE is on the west aisle. The east aisle holds the mobile row.",
-      "choices": [
-        {
-          "label": "Other games?",
-          "next": "games"
-        },
-        {
-          "label": "I will take a look.",
-          "next": "farewell"
-        }
-      ]
-    },
-    "games": {
-      "pitchRef": "deadlight-tavern",
-      "choices": [
-        {
-          "label": "About the Forge.",
-          "next": "forge"
-        },
-        {
-          "label": "Time to explore.",
-          "next": "farewell"
-        }
-      ]
-    },
     "farewell": {
-      "text": "Enjoy the hall. I will be here if you need directions.",
+      "text": "The aisle is clear. May you find something worth returning for.",
       "choices": [
         {
           "label": "Leave conversation.",

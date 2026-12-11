@@ -1,0 +1,8 @@
+[
+  {"id":"plaza","title":"Grand plaza","x":0,"z":8,"lookX":0,"lookZ":-28},
+  {"id":"entrance","title":"Entrance / directory / Mia","x":-4,"z":28,"lookX":-4,"lookZ":25},
+  {"id":"west","title":"Forge titles / west aisle","x":-10,"z":2,"lookX":-18,"lookZ":2},
+  {"id":"mobile","title":"Mobile row / east aisle","x":11,"z":8,"lookX":18,"lookZ":8},
+  {"id":"north","title":"Forge pavilion / north","x":0,"z":-21,"lookX":0,"lookZ":-28},
+  {"id":"corner","title":"Open-source corner","x":20,"z":-24.5,"lookX":20,"lookZ":-29}
+]

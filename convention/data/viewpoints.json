@@ -1,0 +1,12 @@
+[
+  {"id":"spawn","title":"Entrance toward MINNSACE","x":0,"z":29,"lookX":0,"lookZ":-28,"lookY":1.7},
+  {"id":"reverse-plaza","title":"Forge toward plaza","x":0,"z":-20,"lookX":0,"lookZ":25,"lookY":1.7},
+  {"id":"vespers-interior","title":"Inside After Vespers","x":-16.5,"z":14,"lookX":-21,"lookZ":14,"lookY":2.1},
+  {"id":"lethecary-interior","title":"Inside The Lethecary","x":-16.5,"z":-10,"lookX":-21,"lookZ":-10,"lookY":2.1},
+  {"id":"absolution-interior","title":"Inside ABSOLUTION","x":-16.5,"z":-22,"lookX":-21,"lookZ":-22,"lookY":2.1},
+  {"id":"mobile-row","title":"Along the mobile row","x":12,"z":24,"lookX":17,"lookZ":-16,"lookY":1.7},
+  {"id":"sacristan","title":"The Sacristan","x":-12,"z":-23,"lookX":-14,"lookZ":-23,"lookY":1.5},
+  {"id":"mia","title":"Mia by the directory","x":-6,"z":27.5,"lookX":-6,"lookZ":26,"lookY":0.25},
+  {"id":"paladin","title":"Paladin patrol approach","x":0,"z":13,"lookX":0,"lookZ":12,"lookY":1.7},
+  {"id":"usher","title":"Usher patrol approach","x":11,"z":8,"lookX":11,"lookZ":20,"lookY":1.7}
+]

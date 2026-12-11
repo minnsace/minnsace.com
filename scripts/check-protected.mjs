@@ -1,4 +1,4 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -26,6 +26,7 @@ for (const entry of manifest) {
       actual = Buffer.from(await response.arrayBuffer());
     } else actual = await readFile(resolve(directory, mapping[entry.route]));
     const identical = expected.equals(actual);
+    if(option('--snapshot')){await mkdir(resolve(option('--snapshot')),{recursive:true});await writeFile(resolve(option('--snapshot'),entry.file),actual);}
     report.routes.push({ route: entry.route, identical, bytes: actual.length, sha256: hash(actual), expectedSha256: entry.sha256, status, finalUrl });
     if (!identical) report.passed = false;
     console.log(`${identical ? 'PASS' : 'FAIL'} ${entry.route} ${actual.length} bytes ${hash(actual)}`);

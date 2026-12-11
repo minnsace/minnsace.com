@@ -38,6 +38,7 @@ export function makeControls(canvas,camera,navigation,{onTap,onInteract}) {
     get position(){return {...position};},get yaw(){return yaw;},
     setEnabled(value){enabled=value;if(!value){stop();if(locked())document.exitPointerLock();}},
     goTo(point,look=null){if(!enabled)return false;const route=navigation.routeTo(position,point);if(!route.length)return false;path=route;arrivalLook=look;keys.clear();return true;},
+    teleport(point,look=null){if(!enabled||!navigation.canStand(point))return false;stop();position={x:point.x,z:point.z};if(look){yaw=Math.atan2(position.x-look.x,position.z-look.z);pitch=Math.atan2((look.y??EYE_HEIGHT)-EYE_HEIGHT,Math.hypot(position.x-look.x,position.z-look.z));}return true;},
     lookAt(point){yaw=Math.atan2(position.x-point.x,position.z-point.z);pitch=0;},
     stop,
     update(dt){

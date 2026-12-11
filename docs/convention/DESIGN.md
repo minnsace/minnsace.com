@@ -1,5 +1,40 @@
 # Minnsace: The Digital Convention
 
+## 2026-12-11 Blender-free amendment
+
+The authoritative SPEC.md, BUILD-PROMPT.md and WORK-PACKAGE-NOBLENDER.md now
+live beside this file. The work package overrides the earlier model-only
+preview sequence below. `/convention/` publishes a labeled, code-built preview
+on main; `/` stays the studio homepage. `build:release` and the nineteen-asset
+render-review gate are unchanged. No Blender tools or processes are involved.
+
+Booths, signature stand-ins, landmarks and characters use code geometry. Static
+components are merged by material and interaction identity to retain low draw
+counts. The physical board, Exhibitors and dialogue share explicit **teleport
+offers**; walking and touch tap-to-walk retain collision routing. Six area
+destinations live in areas.json, ten repeatable QA views in viewpoints.json.
+The Sacristan now staffs a fixed booth position; the Paladin and usher patrol.
+
+The network adapter is now an explicit opt-in WebSocket client seam, documented
+in PRESENCE.md, default off. No relay or multiplayer UI is deployed. DIALOGUE.md
+describes content editing. BLENDER-QUEUE.md owns the nineteen modeled replacements,
+six Mixamo clips and five reference records; those remain future work.
+
+Budget diagnostics count draw calls and triangles across **both** main and
+reflection passes. Comparing combined triangles to the original main-pass cap
+is conservative. Texture MiB is an estimate: generated RGBA canvas allocations
+including mipmaps plus RGBA16F reflection and depth; browser swapchain/MSAA and
+driver overhead are excluded. It is not a GPU memory measurement. A single
+reflection remains enabled on every tier. Phone/coarse-pointer default is Low.
+The main world chunk is dynamically imported only on entry in landscape; the
+directory does not initialize a renderer. Use `?qa=1` for viewpoint controls and
+diagnostics, and `&backend=webgl2` to exercise fallback. Neither bypasses the
+homepage asset gate. Timings without an identified hardware adapter are
+correctness-only; viewport emulation is not physical phone certification.
+
+Historical design and baseline decisions follow; where they conflict, this
+amendment and the current work package control.
+
 Stage 0, 10 December 2026. Specification for the root experience, not a claim
 that the world or its assets have shipped. Owner retains visual approval.
 

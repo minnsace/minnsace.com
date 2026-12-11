@@ -2,7 +2,7 @@
   "start": "welcome",
   "nodes": {
     "welcome": {
-      "text": "Welcome to the mobile row. Which booth shall we visit?",
+      "text": "Welcome to the mobile row. Four stops, all on this side of the hall. Pick a title and I will point you to its booth.",
       "choices": [
         {
           "label": "Daily Verse.",
@@ -24,8 +24,13 @@
     },
     "daily": {
       "pitchRef": "daily-verse",
-      "text": "Daily Verse is at the south end of this aisle.",
+      "text": "Daily Verse is at the south end of this aisle. Its page has the iPhone link.",
       "choices": [
+        {
+          "label": "Teleport to Daily Verse.",
+          "next": null,
+          "visit": "daily-verse"
+        },
         {
           "label": "Another game.",
           "next": "welcome"
@@ -38,8 +43,13 @@
     },
     "hunt": {
       "pitchRef": "plain-hunt",
-      "text": "Plain Hunt is the next booth north of Daily Verse.",
+      "text": "Plain Hunt is the next booth north of Daily Verse. Further game details have not been announced here.",
       "choices": [
+        {
+          "label": "Teleport to Plain Hunt.",
+          "next": null,
+          "visit": "plain-hunt"
+        },
         {
           "label": "Another game.",
           "next": "welcome"
@@ -55,6 +65,11 @@
       "text": "Its booth is north of Plain Hunt.",
       "choices": [
         {
+          "label": "Teleport to Sudoku.",
+          "next": null,
+          "visit": "sudoku"
+        },
+        {
           "label": "Another game.",
           "next": "welcome"
         },
@@ -66,8 +81,13 @@
     },
     "blocks": {
       "pitchRef": "still-blocks",
-      "text": "Still Blocks is at the north end of the mobile row.",
+      "text": "Still Blocks is at the north end of the mobile row. Further game details have not been announced here.",
       "choices": [
+        {
+          "label": "Teleport to Still Blocks.",
+          "next": null,
+          "visit": "still-blocks"
+        },
         {
           "label": "Another game.",
           "next": "welcome"
@@ -92,7 +112,7 @@
       ]
     },
     "status": {
-      "text": "Each booth shows its current status. Where a verified link is available, its information panel includes it.",
+      "text": "Daily Verse has an app page, and Sudoku has its own page. Plain Hunt and Still Blocks are in development; their panels will gain links when there is a verified destination to share.",
       "choices": [
         {
           "label": "Another game.",
@@ -105,7 +125,7 @@
       ]
     },
     "farewell": {
-      "text": "Enjoy your visit.",
+      "text": "Enjoy the row. The directory is always there if you want to jump to your next stop.",
       "choices": [
         {
           "label": "Leave conversation.",

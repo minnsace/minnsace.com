@@ -2,5 +2,8 @@ __pycache__/
 _site/
 node_modules/
 dist-convention/
+dist-preview/
+protected-before/
+protected-before.json
 art/convention/raw/
 *.blend1

@@ -6,14 +6,20 @@
     "check": "node scripts/check-site.mjs",
     "check:protected": "node scripts/check-protected.mjs",
     "check:live": "node scripts/check-protected.mjs --base https://minnsace.com",
-    "test:convention": "node --test test/convention/navigation.test.mjs test/convention/data.test.mjs",
+    "test:convention": "node --test test/convention/navigation.test.mjs test/convention/data.test.mjs test/convention/network.test.mjs",
     "dev:convention": "vite --config convention/vite.config.mjs --host 127.0.0.1 --port 4322 --strictPort",
     "build:convention": "vite build --config convention/vite.config.mjs",
     "check:assets": "node scripts/check-convention-assets.mjs",
-    "build:release": "npm run check:assets && npm run test:convention && npm run build:convention && node scripts/package-convention.mjs"
+    "build:release": "npm run check:assets && npm run test:convention && npm run build:convention && node scripts/package-convention.mjs",
+    "build:preview": "vite build --config convention/vite.config.mjs --mode preview"
   },
-  "dependencies": { "three": "0.181.2" },
-  "devDependencies": { "vite": "6.4.6", "@gltf-transform/cli": "4.3.0" },
+  "dependencies": {
+    "three": "0.181.2"
+  },
+  "devDependencies": {
+    "vite": "6.4.6",
+    "@gltf-transform/cli": "4.3.0"
+  },
   "engines": {
     "node": ">=20"
   }

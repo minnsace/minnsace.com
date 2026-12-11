@@ -2,7 +2,7 @@
   "start": "welcome",
   "nodes": {
     "welcome": {
-      "text": "Welcome. I am the Sacristan. How may I assist?",
+      "text": "Welcome. The ABSOLUTION exhibit. I am the Sacristan. Your question?",
       "choices": [
         {
           "label": "Tell me about ABSOLUTION.",
@@ -33,10 +33,11 @@
           "label": "Thank you.",
           "next": "farewell"
         }
-      ]
+      ],
+      "text": "A serious subject. The exhibit will tell you what has been announced."
     },
     "role": {
-      "text": "I attend to this booth and its visitors. Courtesy and order are useful habits.",
+      "text": "I attend to the exhibit. I keep its materials in order and receive visitors. You may ask about the game.",
       "choices": [
         {
           "label": "About the game.",
@@ -49,7 +50,7 @@
       ]
     },
     "tone": {
-      "text": "Evil is evil. My part here is to receive you courteously and answer what I can.",
+      "text": "Evil is evil. A courteous reception does not soften what waits in that story. The distinction is quite plain.",
       "choices": [
         {
           "label": "Is there a release date?",
@@ -62,7 +63,7 @@
       ]
     },
     "status": {
-      "text": "It is in development. I have no release date to announce.",
+      "text": "ABSOLUTION is in development. No public demo or release date is listed here. I shall not manufacture either.",
       "choices": [
         {
           "label": "The engine?",
@@ -92,6 +93,11 @@
       "text": "The Forge is north. The other game booths line the west aisle; the mobile row is east. The directory is by the entrance.",
       "choices": [
         {
+          "label": "Teleport to the Forge pavilion.",
+          "next": null,
+          "visit": "forge"
+        },
+        {
           "label": "About ABSOLUTION.",
           "next": "game"
         },
@@ -102,7 +108,7 @@
       ]
     },
     "farewell": {
-      "text": "Of course. Enjoy your visit.",
+      "text": "Very well. The aisle is behind you.",
       "choices": [
         {
           "label": "Leave conversation.",

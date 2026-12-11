@@ -32,6 +32,10 @@ jobs:
         run: npm run build:convention
       - name: Check protected source bytes
         run: node scripts/check-protected.mjs
+      - name: Snapshot protected live routes before deployment
+        run: node scripts/check-protected.mjs --base https://minnsace.com --snapshot protected-before --report protected-before.json
+      - name: Build code-geometry preview (homepage release gate unchanged)
+        run: npm run build:preview
       - name: Package public files
         run: |
           mkdir _site
@@ -39,12 +43,20 @@ jobs:
           cp -r assets _site/assets
           cp -r dailyverse _site/dailyverse
           cp -r sudoku _site/sudoku
+          cp -r dist-preview _site/convention
       - name: Check protected packaged bytes
         run: node scripts/check-protected.mjs --dir _site
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      - name: Retain pre-deploy byte snapshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: protected-before
+          path: |
+            protected-before/
+            protected-before.json
 
   deploy:
     environment:

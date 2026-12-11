@@ -32,7 +32,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Clone for every non-Forge booth using booths.json x/z/yaw. Floor pivot (0,0,0); front +Z."
     },
     {
       "id": "forge-pavilion",
@@ -62,7 +63,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "World (0,0,-28), yaw 0; floor pivot; front +Z."
     },
     {
       "id": "horse-mark",
@@ -90,7 +92,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "World (0,6.8,-29), yaw 0; bottom-center pivot. Clear horse silhouette facing the entrance."
     },
     {
       "id": "minnsace-sign",
@@ -115,7 +118,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "World (0,5,-24), yaw 0; bottom-center pivot. Warm white MINNSACE lettering."
     },
     {
       "id": "directory",
@@ -143,7 +147,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "World (-4,0,25), yaw 0. Floor pivot; screen faces +Z. Mia sits southwest."
     },
     {
       "id": "after-vespers",
@@ -171,7 +176,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth after-vespers, local (2,1.05,-0.8), yaw 0; booth world (-18,0,14), yaw 1.5707963267948966. Bottom-center prop pivot."
     },
     {
       "id": "the-lethecary",
@@ -199,7 +205,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth the-lethecary, local (2,1.05,-0.8), yaw 0; booth world (-18,0,-10), yaw 1.5707963267948966. Bottom-center prop pivot."
     },
     {
       "id": "narrowgate",
@@ -227,7 +234,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth narrowgate, local (2,1.05,-0.8), yaw 0; booth world (-18,0,2), yaw 1.5707963267948966. Bottom-center prop pivot."
     },
     {
       "id": "deadlight-tavern",
@@ -256,7 +264,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth deadlight-tavern, local (2,1.05,-0.8), yaw 0; booth world (-18,0,26), yaw 1.5707963267948966. Bottom-center prop pivot."
     },
     {
       "id": "absolution",
@@ -285,7 +294,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth absolution, local (2,1.05,-0.8), yaw 0; booth world (-18,0,-22), yaw 1.5707963267948966. Bottom-center prop pivot."
     },
     {
       "id": "daily-verse",
@@ -313,7 +323,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth daily-verse, local (2,1.05,-0.8), yaw 0; booth world (18,0,20), yaw -1.5707963267948966. Bottom-center prop pivot."
     },
     {
       "id": "plain-hunt",
@@ -341,7 +352,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth plain-hunt, local (2,1.05,-0.8), yaw 0; booth world (18,0,8), yaw -1.5707963267948966. Bottom-center prop pivot."
     },
     {
       "id": "sudoku",
@@ -369,7 +381,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth sudoku, local (2,1.05,-0.8), yaw 0; booth world (18,0,-4), yaw -1.5707963267948966. Bottom-center prop pivot."
     },
     {
       "id": "still-blocks",
@@ -397,7 +410,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth still-blocks, local (2,1.05,-0.8), yaw 0; booth world (18,0,-16), yaw -1.5707963267948966. Bottom-center prop pivot."
     },
     {
       "id": "open-source",
@@ -424,7 +438,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "Booth open-source, local (2,1.05,-0.8), yaw 0; booth world (20,0,-29), yaw 0. Bottom-center prop pivot."
     },
     {
       "id": "sacristan",
@@ -460,7 +475,8 @@
           "Walk"
         ],
         "source": null
-      }
+      },
+      "placement": "World (-14,0,-23), yaw pi/2. Stationary ABSOLUTION staff; actual controller data in npcs.json."
     },
     {
       "id": "paladin",
@@ -496,7 +512,8 @@
           "Walk"
         ],
         "source": null
-      }
+      },
+      "placement": "Spawn (-5,0,12), route (-5,12) → (5,12) → (5,0) → (-5,0), 1 m/s."
     },
     {
       "id": "usher",
@@ -532,7 +549,8 @@
           "Walk"
         ],
         "source": null
-      }
+      },
+      "placement": "Spawn (11,0,20); patrol Z 20,8,-4,-16 at X=11, .9 m/s."
     },
     {
       "id": "mia",
@@ -560,7 +578,8 @@
       "afterBytes": null,
       "triangles": null,
       "textureBytes": null,
-      "animation": null
+      "animation": null,
+      "placement": "World (-6,0,26), yaw 0. Static curled sleeping pose on cushion; no speech or locomotion."
     }
   ]
 }

@@ -6,6 +6,15 @@ import {NpcController} from '../../convention/src/npc.mjs';
 import {makeNavigation} from '../../convention/src/navigation.mjs';
 const read=async p=>JSON.parse(await readFile(new URL('../../convention/data/'+p,import.meta.url)));
 const booths=await read('booths.json'),npcs=await read('npcs.json');
+const areas=await read('areas.json');
+test('every directory and dialogue destination resolves to a walkable approach',async()=>{
+  const nav=makeNavigation(booths);
+  for(const a of areas)assert.ok(nav.canStand(a),a.id);
+  for(const v of await read('viewpoints.json'))assert.ok(nav.canStand(v),v.id);
+  for(const npc of npcs.filter(n=>n.dialogue))for(const n of Object.values((await read('dialogue/'+npc.dialogue+'.json')).nodes))for(const c of n.choices)if(c.visit)assert.ok([...booths,...areas].some(d=>d.id===c.visit),c.visit);
+  const paladin=await read('dialogue/paladin.json');for(const id of ['after-vespers','the-lethecary','narrowgate','deadlight-tavern','absolution'])assert.ok(Object.values(paladin.nodes).some(n=>n.pitchRef===id));
+  assert.equal(npcs.find(n=>n.id==='sacristan').speed,0);
+});
 test('eleven unique exhibitors with supported links and attributed copy',()=>{
   assert.equal(booths.length,11);assert.equal(new Set(booths.map(b=>b.id)).size,11);
   for(const b of booths){assert.ok(b.evidence&&b.pitch);assert.match(b.color,/^#[0-9a-f]{6}$/i);if(b.href)assert.match(b.href,/^(https:\/\/|\/(?!\/))/);}

@@ -4,6 +4,7 @@ export class NpcController {
   constructor(def,representation,navigation) {
     this.def=def;this.view=representation;this.nav=navigation;this.position={...def.route[0]};
     this.routeIndex=0;this.path=[];this.state='idle';this.wait=1;this.resumeState='idle';
+    this.view.root.rotation.y=def.yaw||0;
     this.sync();
   }
   sync(){this.view.root.position.set(this.position.x,0,this.position.z);this.view.setState(this.state);}
