@@ -2,10 +2,10 @@
   {
     "route": "/privacy",
     "file": "privacy.html",
-    "bytes": 5802,
-    "sha256": "d67885f96e8c256483840085af5f2ff0a53b525b3ea309004f2edd0b4f55cdce",
+    "bytes": 6692,
+    "sha256": "53e82e0eeab32b947bc199e61b5c7fafa69fe97c5cf5a923c621384f2bdb5fca",
     "response": "200|https://minnsace.com/privacy",
-    "capturedAt": "2026-12-10T23:52:12.7364021Z"
+    "capturedAt": "2026-12-13T04:12:06.0000000Z"
   },
   {
     "route": "/app-ads.txt",
