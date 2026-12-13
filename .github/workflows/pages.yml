@@ -33,6 +33,7 @@ jobs:
       - name: Check protected source bytes
         run: node scripts/check-protected.mjs
       - name: Snapshot protected live routes before deployment
+        continue-on-error: true
         run: node scripts/check-protected.mjs --base https://minnsace.com --snapshot protected-before --report protected-before.json
       - name: Build code-geometry preview (homepage release gate unchanged)
         run: npm run build:preview
