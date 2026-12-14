@@ -2,33 +2,25 @@
   {
     "route": "/privacy",
     "file": "privacy.html",
-    "bytes": 6692,
-    "sha256": "53e82e0eeab32b947bc199e61b5c7fafa69fe97c5cf5a923c621384f2bdb5fca",
+    "bytes": 5004,
+    "sha256": "f8b1869e0392f711e60d018338ef4d6b905d0c870d25c7e966a26b8223877a3c",
     "response": "200|https://minnsace.com/privacy",
-    "capturedAt": "2026-12-13T04:12:06.0000000Z"
-  },
-  {
-    "route": "/app-ads.txt",
-    "file": "app-ads.txt",
-    "bytes": 59,
-    "sha256": "3b217947b383738cfb5990ecace4de88708629a8ca5bede69a3bc4b4037e9c73",
-    "response": "200|https://minnsace.com/app-ads.txt",
-    "capturedAt": "2026-12-10T23:52:12.8748829Z"
+    "capturedAt": "2026-12-14T03:13:12.0000000Z"
   },
   {
     "route": "/sudoku/",
     "file": "sudoku.html",
-    "bytes": 4089,
-    "sha256": "197a9ec6834908f7dc6ae7e8d268ebb61881c1d751b6e3059d07540e573a4629",
+    "bytes": 4064,
+    "sha256": "1c4e34b7d29af569ad21e4e643bfb792dff2d8685ac12de2cc7eccb3c1e7fda2",
     "response": "200|https://minnsace.com/sudoku/",
-    "capturedAt": "2026-12-10T23:52:13.1329825Z"
+    "capturedAt": "2026-12-14T03:13:12.0000000Z"
   },
   {
     "route": "/dailyverse",
     "file": "dailyverse.html",
-    "bytes": 4013,
-    "sha256": "f0b46e88b63ae7e4b06de353898c773ea606aeca3d5c3b17cc6678f26fd4840f",
+    "bytes": 3963,
+    "sha256": "e61e994ec465fc21405d8483b8af31de8ffd9b87407a58a95264aac41fdd3a8d",
     "response": "200|https://minnsace.com/dailyverse/",
-    "capturedAt": "2026-12-10T23:52:13.3275690Z"
+    "capturedAt": "2026-12-14T03:13:12.0000000Z"
   }
 ]
