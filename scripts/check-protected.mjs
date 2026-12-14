@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const baseline = resolve(root, 'docs/convention/protected');
-const mapping = { '/privacy': 'privacy.html', '/app-ads.txt': 'app-ads.txt', '/sudoku/': 'sudoku/index.html', '/dailyverse': 'dailyverse/index.html' };
+const mapping = { '/privacy': 'privacy.html', '/sudoku/': 'sudoku/index.html', '/dailyverse': 'dailyverse/index.html' };
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const args = process.argv.slice(2);
 const option = name => args.includes(name) ? args[args.indexOf(name) + 1] : null;
